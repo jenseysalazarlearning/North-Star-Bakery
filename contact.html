@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery - Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="bakery-logo.png" alt="North Star Bakery logo">
+    <h1>Contact and Pre-Orders</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Location and Hours</h2>
+      <p>Address: 412 Main Street</p>
+      <p>Hours: Tuesday - Sunday, 6:30 AM - 4:00 PM (Closed Mondays)</p>
+    </section>
+
+    <section>
+      <h2>Pre-Order and Inquiry Form</h2>
+      <p>Fill out this form to ask a question or request a pre-order.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact Information</legend>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order or Question Details</legend>
+          <label for="request-type">Request Type:</label>
+          <select id="request-type" name="request-type" required>
+            <option value="">Choose one</option>
+            <option value="pre-order">Pre-order</option>
+            <option value="general-question">General question</option>
+          </select>
+          <label for="pickup-date">Pickup Date:</label>
+          <input type="date" id="pickup-date" name="pickup-date" required>
+          <label for="item-details">Item Details:</label>
+          <textarea id="item-details" name="item-details" rows="4" cols="35" required></textarea>
+          <label for="allergy-notes">Allergy Notes (if applicable):</label>
+          <textarea id="allergy-notes" name="allergy-notes" rows="2" cols="35"></textarea>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>
