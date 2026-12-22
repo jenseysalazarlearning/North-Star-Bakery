@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>North Star Bakery - Contact</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -19,26 +20,25 @@
       </ul>
     </nav>
   </header>
-
   <main>
     <section>
       <h2>Location and Hours</h2>
       <p>Address: 412 Main Street</p>
       <p>Hours: Tuesday - Sunday, 6:30 AM - 4:00 PM (Closed Mondays)</p>
     </section>
-
     <section>
       <h2>Pre-Order and Inquiry Form</h2>
-      <p>Fill out this form to ask a question or request a pre-order.</p>
-      <form action="#" method="post">
+      <p>Fill out this form to ask a question or request a pre-order. Any favorites you saved on the Products page are automatically filled in below.</p>
+      <form id="preorder-form" action="#" method="post" novalidate>
         <fieldset>
           <legend>Contact Information</legend>
           <label for="name">Name:</label>
           <input type="text" id="name" name="name" required>
+          <span id="name-error" class="error-message"></span>
           <label for="email">Email:</label>
           <input type="email" id="email" name="email" required>
+          <span id="email-error" class="error-message"></span>
         </fieldset>
-
         <fieldset>
           <legend>Order or Question Details</legend>
           <label for="request-type">Request Type:</label>
@@ -47,21 +47,21 @@
             <option value="pre-order">Pre-order</option>
             <option value="general-question">General question</option>
           </select>
+          <span id="request-type-error" class="error-message"></span>
           <label for="pickup-date">Pickup Date:</label>
           <input type="date" id="pickup-date" name="pickup-date" required>
+          <span id="pickup-date-error" class="error-message"></span>
           <label for="item-details">Item Details:</label>
           <textarea id="item-details" name="item-details" rows="4" cols="35" required></textarea>
+          <span id="item-details-error" class="error-message"></span>
           <label for="allergy-notes">Allergy Notes (if applicable):</label>
           <textarea id="allergy-notes" name="allergy-notes" rows="2" cols="35"></textarea>
         </fieldset>
-
         <button type="submit">Submit</button>
+        <p id="form-status"></p>
       </form>
     </section>
   </main>
-
-  <footer>
-    <p>&copy; 2026 North Star Bakery</p>
-  </footer>
+  <footer><p>&copy; 2026 North Star Bakery</p></footer>
 </body>
 </html>
