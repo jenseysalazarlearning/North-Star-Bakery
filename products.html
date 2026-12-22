@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>North Star Bakery - Products</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -21,6 +22,20 @@
   </header>
 
   <main>
+    <section>
+      <h2>Interactive Menu Filter &amp; Favorites Tracker</h2>
+      <p>Filter our baked goods by category and save your favorites to auto-fill our pre-order form.</p>
+      <div class="filter-controls">
+        <button type="button" class="filter-btn active-filter" data-category="All">All</button>
+        <button type="button" class="filter-btn" data-category="Breads">Breads</button>
+        <button type="button" class="filter-btn" data-category="Pastries">Pastries</button>
+        <button type="button" class="filter-btn" data-category="Cakes">Cakes</button>
+      </div>
+      <div id="interactive-catalog"></div>
+      <h3>Your Saved Favorites</h3>
+      <div id="favorites-summary"></div>
+    </section>
+
     <section>
       <h2>Signature Loaf</h2>
       <figure>
